@@ -2,6 +2,7 @@
 	<view class="flex-col page">
 		<!-- 顶部横幅区域 -->
 		<view class="flex-row justify-end section section-bg"></view>
+		<button class="workbench-link" @click="openWorkbench">排盘工作台 · 六种技法 <text>↗</text></button>
 
 		<!-- 导航标签区 -->
 		<view class="flex-row relative section_2">
@@ -107,6 +108,7 @@
 			console.log('转发+1')
 		},
 		methods: {
+			openWorkbench() { uni.navigateTo({ url: '/pages/workbench/index' }) },
 			// 拉取启用状态的智能体列表（后端 /agent/agent/agentOptions，无需权限校验）
 			async fetchAgentList() {
 				this.loading = true
@@ -176,6 +178,7 @@
 </style>
 
 <style lang="scss">
+.workbench-link { display:flex; justify-content:space-between; align-items:center; margin:0 24rpx 24rpx; padding:8rpx 22rpx; border-radius:14rpx; background:#254638; color:#fff9eb; font-size:28rpx; text-align:left; }
 	/* Flex 布局工具类 */
 	.flex-col {
 		display: flex;

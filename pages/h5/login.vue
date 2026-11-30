@@ -23,10 +23,10 @@
         <u-button type="success" text="登录" customStyle="margin-top: 50px" shape="circle" @click="submit">
         </u-button>
       </view>
-      <!-- 脚注功能 -->
-<!--      <view class="footer">
-        <text class="footer-text" @click="register">账号注册</text>
-      </view> -->
+      <view class="footer">
+        <navigator class="footer-text" url="/pages/workbench/index">排盘工作台</navigator>
+        <navigator class="footer-text" url="/pages/h5/register">账号注册</navigator>
+      </view>
     </view>
   </view>
 </template>
@@ -131,10 +131,6 @@ export default {
     //     }
     //   })
     // },
-    // 账号注册
-    register() {
-      uni.$u.route('/pages/h5/register');
-    },
   }
 }
 </script>

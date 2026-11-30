@@ -5,6 +5,8 @@
 
 
 let setting = {
+	// Point this at the same published RuoYi Web frontend for App/mini-program builds.
+	workbench_origin: 'http://127.0.0.1:18080',
 	base_url: 'http://127.0.0.1:6039',
 	ws: 'ws://127.0.0.1:6039/chat/ws',
 }
